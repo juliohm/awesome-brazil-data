@@ -56,32 +56,20 @@ To the extent possible under law, all contributors have waived all copyright and
 ## Brasil
 
 - [QEdu](http://www.qedu.org.br) &mdash; Dados de educação.
-- [TIC Pesquisas](http://cetic.br/pesquisas) &mdash; Pesquisas sobre educação, saúde, etc.
 - [IBGE](http://www.ibge.gov.br) &mdash; Dados do Instituto brasileiro de geografia e estatística.
-- [Datapedia](http://www.datapedia.info) &mdash; Dados organizados por região.
 - [INPE](https://data.inpe.br) &mdash; Dados de clima.
 - [Infraero](https://github.com/ehrhardt/Infraero) &mdash; Dados da Infraero (Python).
 - [congressbr](https://github.com/RobertMyles/congressbr) &mdash; Dados do senado federal e câmara dos deputados (R).
 - [Dados Abertos Brasil](https://dados.gov.br) &mdash; Portal dos dados abertos do Brasil, com conjuntos de dados governamentais.
 - [Câmara dos Deputados](https://dadosabertos.camara.leg.br/swagger/api.html#staticfile) &mdash; Dados abertos da câmara dos deputados.
-- [places.br](https://github.com/paulofreitas/places.br) &mdash; Dados geográficos.
 - [flora](https://github.com/gustavobio/flora) &mdash; Dados da flora brasileira (R).
-- [BrazilianFootball](https://github.com/DiSiqueira/BrazilianFootball) &mdash; Dados de futebol (shell script).
-- [openfootball/br-brazil](https://github.com/openfootball/br-brazil) &mdash; Dados do campeonato brasileiro.
-- [geodata-br](https://github.com/tbrugz/geodata-br) &mdash; Perímetros dos munícipios brasileiros por estado (GeoJSON).
-- [gis-dataset-brasil](https://github.com/fititnt/gis-dataset-brasil) &mdash; Coleção de shapefiles, GeoJSON e TopoJSON no Brasil.
-- [br-atlas](https://github.com/carolinabigonha/br-atlas) &mdash; TopoJSON de mapas do Brasil criados automaticamente dos dados IBGE.
 - [E-Commerce](https://www.kaggle.com/olistbr/brazilian-ecommerce) &mdash; Dados de 100k pedidos realizados em marketplaces brasileiros entre 2016 e 2018.
 - [covid.saude.gov.br](https://covid.saude.gov.br) &mdash; Dados do COVID-19 por estados do Brasil.
-- [globalweather](https://globalweather.tamu.edu) &mdash; Dados de clima em qualquer parte do mapa do Brasil.
 - [Mapbiomas](https://mapbiomas.org) &mdash; Dados de biomas no Brasil produzidos pelo Mapbiomas.
 - [Terrabrasilis](http://terrabrasilis.dpi.inpe.br/en/home-page) &mdash; Dados de monitoramento ambiental produzidos pelo INPE.
 - [DNIT](https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/dnit-geo) &mdash; Dados de estradas oficiais do Brasil produzidos pelo DNIT.
-- [INMET](https://github.com/JuliaClimate/GeoArtifacts.jl) &mdash; Dados de estações meteorológicas do Brasil produzidos pelo INMET (Julia)
-- [GADM](https://gadm.org) &mdash; Coleção de Shapefile de estados, cidades, municípios
+- [INMET](https://github.com/JuliaClimate/INMET.jl) &mdash; Dados de estações meteorológicas do Brasil produzidos pelo INMET (Julia)
 - [GeoBR](https://github.com/ipea/geobr) &mdash; Coleção de GeoPackage de estados, cidades, municípios (Python, R)
-- [NaturalEarth](https://www.naturalearthdata.com) &mdash; Coleção de GeoJSON e GeoTIFF de estados, aeroportos, rios, etc.
-- [Sotaque Brasileiro](https://github.com/sotaque-brasileiro/sotaque-brasileiro/releases) &mdash; Base de dados colaborativa para estudo de regionalismos através da voz.
 - [Crime Brasil](https://crimebrasil.com.br) &mdash; Dados de ocorrências criminais geocodificadas por bairro (RS), município (MG/RJ) e nacionais (PRF/DATASUS). API REST + CSV/Parquet, CC BY 4.0.
 - [ANP-TERRESTRE](https://reate.cprm.gov.br/anp/TERRESTRE) &mdash; Dados públicos de sísmica terrestre disponibilizados de forma gratuita pela ANP.
 - [OpendataSGB](https://opendata.sgb.gov.br/datasets) &mdash; Dados públicos do serviço geológico do Brasil.
