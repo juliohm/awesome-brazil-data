@@ -77,6 +77,7 @@ To the extent possible under law, all contributors have waived all copyright and
 - [DeBRief.jl](https://github.com/dantebertuzzi/DeBRief.jl) &mdash; Estatísticas de crime e violência publicadas pelo ministério da justiça e segurança pública (Julia).
 - [logos-bancos-br](https://github.com/rzmt/logos-bancos-br) &mdash; Logos de instituições financeiras do Brasil (JavaScript).
 - [stackin-io/data-source](https://github.com/stackin-io/data-source) &mdash; Publicações oficiais dos documentos fiscais eletrônicos brasileiros.
+- [Brazil Agro IBGE Rankings](https://github.com/codeaustral-oss/brazil-agro-ibge-rankings) &mdash; Rankings estaduais de produção agrícola (soja, milho, cana-de-açúcar, café, algodão, arroz, feijão, laranja, trigo, mandioca) e calendários de safra derivados do IBGE PAM e CONAB em JSON e CSV (licença MIT).
 
 ## Acre
 
