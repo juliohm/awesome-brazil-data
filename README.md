@@ -129,6 +129,7 @@ To the extent possible under law, all contributors have waived all copyright and
 ## Rio de Janeiro
 
 - [Dados Prefeitura do Rio de Janeiro](http://data.rio) &mdash; Dados de escolas, estabelecimentos de saúde, etc.
+- [Agenda Cultural do Rio de Janeiro](https://todososrios.com.br/dados) &mdash; Agenda cultural do município.
 
 ## Rio Grande do Norte
 
