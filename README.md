@@ -129,6 +129,7 @@ To the extent possible under law, all contributors have waived all copyright and
 ## Rio de Janeiro
 
 - [Dados Prefeitura do Rio de Janeiro](http://data.rio) &mdash; Dados de escolas, estabelecimentos de saúde, etc.
+- - [Todos os Rios](https://todososrios.com.br/dados/) — Agenda cultural do município do Rio de Janeiro (shows, teatro, exposições, cinema, programação infantil), dois meses à frente, atualizada diariamente, em CSV, JSON e iCalendar (ODbL)
 
 ## Rio Grande do Norte
 
